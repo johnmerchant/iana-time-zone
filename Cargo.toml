@@ -42,7 +42,7 @@ log = "0.4.14"
 wasm-bindgen = { version = "0.2.89", optional = true }
 
 [target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dev-dependencies]
-wasm-bindgen-test = "0.3.46"
+wasm-bindgen-test = "=0.3.46"
 getrandom = { version = "0.2.1", features = ["js"] }
 
 [target.'cfg(target_os = "haiku")'.dependencies]
